@@ -6,7 +6,7 @@ Personal portfolio site (`https://avanbraeckel.github.io`). Design rationale: `P
 
 - **`site/`**: the live site. Next.js 16 (App Router, TypeScript strict) statically exported (`output: 'export'`, `trailingSlash: true`). All commands run from here; see `package.json` scripts.
 - **`archive/`**: not deployed or linked, but public on GitHub: co-op report PDFs, full-resolution photos, the Transient zip, a runnable legacy site. The build reads images and the zip from here.
-- **Legacy (pending the owner's approval to delete):** the HTML5 UP pages and folders at the repo root and `react-app/`. Nothing depends on them except lines marked `legacy-fallback`; `site/src/media/sources.test.ts` guards this.
+- **Legacy (pending the owner's approval to delete):** the HTML5 UP pages and folders at the repo root (a runnable copy is in `archive/legacy-site/`). Nothing depends on them except lines marked `legacy-fallback`; `site/src/media/sources.test.ts` guards this.
 
 ## Gotchas
 
