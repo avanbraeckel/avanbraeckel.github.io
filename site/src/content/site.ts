@@ -27,7 +27,7 @@ export interface SiteConfig {
   tagline: string | null;
   /** Public contact email. Owner input needed. */
   email: string | null;
-  /** Hidden everywhere while null (the owner is updating the PDF). */
+  /** Hidden everywhere while null. */
   resume: { label: string; href: string } | null;
   nav: readonly NavItem[];
   social: readonly SocialLink[];
@@ -38,9 +38,7 @@ export const site: SiteConfig = {
   url: "https://avanbraeckel.github.io",
   tagline: null,
   email: null,
-  // Hidden until the owner uploads an updated PDF; restore with
-  // { label: "Résumé", href: "/resume.pdf" }.
-  resume: null,
+  resume: { label: "Résumé", href: "/Austin_Van_Braeckel_Resume.pdf" },
   nav: [
     { label: "Projects", href: "/projects/" },
     { label: "Experience", href: "/experience/" },
